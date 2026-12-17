@@ -7,3 +7,6 @@ __pycache__/
 data/*
 *.mp4
 *.mov
+
+.venv-sota/
+models/

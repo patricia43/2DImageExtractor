@@ -1,0 +1,9 @@
+method,psnr,ssim,lpips
+Bicubic (1 cadru),24.96,0.774,0.37
+SR multi-cadru (noi),28.53,0.873,0.221
+SwinIR_x2 (1 cadru),25.0,0.771,0.34
+SwinIR_x2 (medie),25.73,0.819,0.329
+HAT_x2 (1 cadru),24.97,0.769,0.338
+HAT_x2 (medie),25.74,0.819,0.329
+RealESRGAN_x2plus (1 cadru),26.42,0.836,0.161
+RealESRGAN_x2plus (medie),27.17,0.863,0.162

@@ -1,0 +1,50 @@
+frame,kept,reason,inliers,matches,ecc_cc,sharpness_ratio,occluded
+0,True,reference,,,,1.0,0.0
+3,True,,557,580,0.9979,0.55,0.0
+6,True,,393,416,0.9966,0.5,0.0
+9,False,too blurry,388,404,0.9955,0.42,0.001
+12,True,,513,539,0.9955,0.6,0.0
+15,True,,98,124,0.9866,0.52,0.006
+18,True,,310,345,0.9782,0.7,0.003
+21,False,too few matches,8,24,,,
+24,False,too few matches,6,13,,,
+27,False,too few matches,17,32,,,
+30,False,occluded,68,91,0.7802,0.5,0.285
+33,False,too few matches,12,26,,,
+36,False,too few matches,11,27,,,
+39,False,too few matches,22,44,,,
+42,False,occluded,138,182,0.7866,0.53,0.379
+45,False,too few matches,18,28,,,
+48,False,too few matches,22,31,,,
+51,False,occluded,46,72,0.7677,0.21,0.476
+54,False,occluded,96,128,0.772,0.37,0.518
+57,False,occluded,218,261,0.7756,0.5,0.548
+60,False,occluded,180,218,0.7799,0.46,0.561
+63,False,occluded,207,253,0.7812,0.5,0.578
+66,False,occluded,143,179,0.7716,0.32,0.602
+69,False,too few matches,19,35,,,
+72,False,occluded,40,58,0.7629,0.12,0.658
+75,False,too few matches,15,33,,,
+78,False,too few matches,17,36,,,
+81,False,occluded,87,137,0.8305,0.18,0.648
+84,False,occluded,177,273,0.8448,0.4,0.665
+87,False,occluded,100,133,0.8513,0.25,0.666
+90,False,occluded,269,354,0.8534,0.49,0.673
+93,False,occluded,128,172,0.8489,0.31,0.675
+96,False,too few matches,0,3,,,
+99,False,too few matches,0,2,,,
+102,False,too few matches,0,0,,,
+105,False,occluded,30,53,0.6458,0.21,0.707
+108,False,too few matches,4,5,,,
+111,False,too few matches,8,16,,,
+114,False,too few matches,9,15,,,
+117,False,too few matches,9,15,,,
+120,False,too few matches,19,36,,,
+123,False,occluded,127,163,0.8597,0.26,0.624
+126,False,occluded,122,170,0.8636,0.27,0.623
+129,False,occluded,386,466,0.8631,0.58,0.629
+132,False,occluded,297,373,0.8624,0.5,0.629
+135,False,occluded,47,78,0.8613,0.22,0.612
+138,False,too few matches,10,20,,,
+141,False,too few matches,8,14,,,
+144,False,occluded,119,154,0.8774,0.32,0.616
